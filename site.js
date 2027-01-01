@@ -14,7 +14,7 @@ const AG=[
 [d(2027,4,3),d(2027,4,3),'3 avril','Samedi','Doubles adultes','double'],
 [d(2027,4,1),d(2027,5,31),'Avril et mai','','Tournoi interne du TCC','tournoi'],
 [d(2027,4,17),d(2027,4,17),'17 avril','Samedi','Pâques','fete'],
-[d(2027,4,19),d(2027,4,30),'19 au 30 avril','','Stages loisirs et compétition','stage'],
+[d(2027,4,19),d(2027,4,23),'19 au 23 avril','','Stages loisirs et compétition','stage'],
 [d(2027,6,26),d(2027,6,26),'26 juin','Samedi','Fête du tennis','fete']];
 const next=AG.find(e=>e[1]>=jour);
 const li=e=>{const f=e[1]<jour,n=e===next;return `<li class="${e[5]} ${f?'fini':n?'next':''}"><time>${e[2]}${e[3]?`<small>${e[3]}</small>`:''}</time><b>${e[4]}</b>${f?'<i>Terminé</i>':n?'<i>Prochain rendez-vous</i>':''}</li>`};
