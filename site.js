@@ -24,7 +24,7 @@ $('ag3').innerHTML=(av.length?av:AG.slice(-3)).map(li).join('');
 // Stages : [saison, couleur, largeur, [[fin, jours, mois]...]]
 const ST=[['Toussaint','terre','',[[d(2026,10,23),'19 au 23','octobre'],[d(2026,10,30),'26 au 30','octobre']]],['Hiver','bleu','un',[[d(2027,3,5),'1er au 5','mars']]],['Printemps','jaune','un',[[d(2027,4,23),'19 au 23','avril']]],['Été','ciel','tout',[[d(2027,7,9),'5 au 9','juillet'],[d(2027,7,30),'26 au 30','juillet'],[d(2027,8,27),'23 au 27','août']]]];
 const proch=ST.find(s=>s[3].some(x=>x[0]>=jour));
-$('dates').innerHTML=ST.map(s=>{const f=s[3].every(x=>x[0]<jour);return `<li class="${s[1]} ${s[2]} ${f?'fini':''}"><div class="hd"><h3>${s[0]}</h3>${f?'<span class="et">Terminé</span>':s===proch?'<span class="et pr">Prochain stage</span>':''}</div><div class="sem">${s[3].map(x=>`<div class="${x[0]<jour?'ps':''}"><b>${x[1]}</b><span>${x[2]}</span></div>`).join('')}</div></li>`}).join('');
+$('dates').innerHTML=$('dates2').innerHTML=ST.map(s=>{const f=s[3].every(x=>x[0]<jour);return `<li class="${s[1]} ${s[2]} ${f?'fini':''}"><div class="hd"><h3>${s[0]}</h3>${f?'<span class="et">Terminé</span>':s===proch?'<span class="et pr">Prochain stage</span>':''}</div><div class="sem">${s[3].map(x=>`<div class="${x[0]<jour?'ps':''}"><b>${x[1]}</b><span>${x[2]}</span></div>`).join('')}</div></li>`}).join('');
 // Choix du cours
 const inc='Adhésion et licence comprises.',sel=' Sur sélection des coachs.',T=[
 ['Moins de 11 ans','Tennis couleur',inc,[['Loisir','1h',260],['Perfectionnement','1h30',300],['Perfectionnement','2h',360],['Compétition','3h',400]]],

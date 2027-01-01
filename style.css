@@ -254,3 +254,5 @@ footer a{overflow-wrap:anywhere}
 .dates>.fini{background:#a8583f}
 .sem .ps{background:#ffffffd9;color:#3a4858}
 @media(max-width:640px){.ag .next i{grid-column:1/-1;grid-row:3;justify-self:start;margin-top:6px}.ag .next time{grid-column:1/-1}}
+.sst{font-size:clamp(24px,2.2vw,30px);margin:0 0 20px}.dates+.sst{margin-top:48px}
+.nuit .dates>.ciel,.nuit .dates>.ciel h3{color:var(--encre)}
