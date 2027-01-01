@@ -9,7 +9,7 @@ const AG=[
 [d(2026,10,24),d(2026,10,24),'24 octobre','Samedi','Octobre rose, TMC Femmes','tournoi'],
 [d(2026,12,19),d(2026,12,19),'19 décembre','Samedi','Boom de Noël','fete'],
 [d(2027,2,13),d(2027,2,13),'13 février','Samedi','TMC interne 12-17 ans','tournoi'],
-[d(2027,2,22),d(2027,3,5),'22 février au 5\u00a0mars','','Stages loisirs et compétition','stage'],
+[d(2027,3,1),d(2027,3,5),'1er au 5\u00a0mars','','Stages loisirs et compétition','stage'],
 [d(2027,3,27),d(2027,3,27),'27 mars','Samedi','TMC interne 8-12 ans','tournoi'],
 [d(2027,4,3),d(2027,4,3),'3 avril','Samedi','Doubles adultes','double'],
 [d(2027,4,1),d(2027,5,31),'Avril et mai','','Tournoi interne du TCC','tournoi'],
